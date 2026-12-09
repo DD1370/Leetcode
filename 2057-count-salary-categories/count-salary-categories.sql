@@ -1,4 +1,4 @@
-# Write your MySQL query statement below
+
 SELECT
     'Low Salary' As category
     ,COUNT(CASE WHEN income<20000 THEN 1 END) AS accounts_count
